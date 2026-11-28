@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Day — Friday 27 November 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { margin: 0; padding: 0; background: #F6F1E7; }
+  body { font-family: "Noto Sans", "DejaVu Sans", sans-serif; }
+
+  .page {
+    width: 1024px; height: 1024px;
+    background: #F6F1E7; color: #161616;
+    display: flex; flex-direction: column;
+    overflow: hidden;
+  }
+
+  /* Masthead */
+  .masthead {
+    background: #14213D; color: #fff;
+    text-align: center; padding: 18px 24px 0;
+    flex: 0 0 auto;
+  }
+  .masthead h1 {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-weight: 700; font-size: 52px; line-height: 1.05;
+    letter-spacing: 1px;
+  }
+  .masthead .date {
+    margin-top: 8px;
+    font-size: 25px; font-weight: 700; letter-spacing: 3px;
+    color: #FCA311;
+  }
+  .masthead .rule { height: 6px; background: #FCA311; margin: 14px -24px 0; }
+
+  .content {
+    flex: 1 1 auto;
+    padding: 16px 24px 14px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    min-height: 0;
+  }
+
+  /* Cards */
+  .card {
+    background: #fff; border: 1px solid #DAD3C4; border-radius: 10px;
+    overflow: hidden; position: relative;
+    display: flex; flex-direction: column;
+  }
+  .card::before {
+    content: ""; display: block; height: 6px; flex: 0 0 auto;
+    background: var(--accent);
+  }
+  .card .body { padding: 12px 20px 14px; display: flex; flex-direction: column; min-height: 0; }
+  .card .top { display: flex; align-items: center; gap: 14px; }
+  .icon {
+    width: 52px; height: 52px; flex: 0 0 auto; border-radius: 50%;
+    background: var(--accent); display: flex; align-items: center; justify-content: center;
+  }
+  .icon svg { width: 34px; height: 34px; }
+  .kicker {
+    font-size: 18px; font-weight: 700; letter-spacing: 1.5px;
+    color: var(--accent);
+  }
+  .headline {
+    font-weight: 700; color: #161616;
+    text-wrap: balance;
+  }
+  .summary { color: #4A4A4A; line-height: 1.45; }
+
+  /* Lead story: full width, serif headline */
+  .lead { flex: 0 0 auto; }
+  .lead .body { padding: 14px 26px 16px; }
+  .lead .headline {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-size: 36px; line-height: 1.12; margin-top: 10px;
+  }
+  .lead .summary { font-size: 20px; margin-top: 8px; }
+
+  /* Grid: 6 columns; row 1 = 3 cards, row 2 = 2 wide cards */
+  .grid {
+    flex: 0 0 auto;
+    display: grid; grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: auto auto; gap: 14px;
+  }
+  .grid .card { min-height: 0; }
+  .grid .span2 { grid-column: span 2; }
+  .grid .span3 { grid-column: span 3; }
+  .grid .headline { font-size: 26px; line-height: 1.18; margin-top: 10px; }
+  .grid .summary { font-size: 19px; margin-top: 8px; }
+
+  /* Also strip */
+  .also {
+    flex: 0 0 auto;
+    background: #14213D; color: #fff; border-radius: 8px;
+    padding: 10px 18px; font-size: 18px; font-weight: 700; line-height: 1.4;
+  }
+
+  /* Footer */
+  .footer {
+    flex: 0 0 auto; text-align: center;
+    font-size: 15px; line-height: 1.5; color: #4A4A4A;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <h1>THE WORLD IN ONE DAY</h1>
+    <div class="date">FRIDAY &middot; 27 NOVEMBER 2026</div>
+    <div class="rule"></div>
+  </header>
+
+  <div class="content">
+    <!-- Lead story -->
+    <article class="card lead" style="--accent:#1E50A0">
+      <div class="body">
+        <div class="top">
+          <span class="icon"><svg viewBox="0 0 48 48" fill="none"><path d="M14 6v36M34 6v36" stroke="#fff" stroke-width="3"/><path d="M14 6l14 5-14 5zM34 6l12 5-12 5z" fill="#fff"/></svg></span>
+          <span class="kicker">DIPLOMACY</span>
+        </div>
+        <h2 class="headline">Trump presses Putin on Europe</h2>
+        <p class="summary">Trump says he asked Putin in China to pull back &ldquo;all military aggression&rdquo; against Europe.</p>
+      </div>
+    </article>
+
+    <!-- The other five stories -->
+    <div class="grid">
+      <article class="card span2" style="--accent:#008080">
+        <div class="body">
+          <div class="top">
+            <span class="icon"><svg viewBox="0 0 48 48" fill="none"><ellipse cx="18" cy="26" rx="11" ry="8" fill="#fff"/><ellipse cx="28" cy="20" rx="12" ry="9" fill="#fff"/><ellipse cx="36" cy="27" rx="9" ry="7" fill="#fff"/><path d="M26 30l-5 6h4l-3 6 9-9h-4l3-3z" fill="#FCA311"/></svg></span>
+            <span class="kicker">CYBERATTACK</span>
+          </div>
+          <h2 class="headline">US Air Force cloud hacked</h2>
+          <p class="summary">Hackers breach the Air Force&rsquo;s flagship Cloud One platform, Reuters reports.</p>
+        </div>
+      </article>
+
+      <article class="card span2" style="--accent:#B22222">
+        <div class="body">
+          <div class="top">
+            <span class="icon"><svg viewBox="0 0 48 48" fill="none"><ellipse cx="24" cy="24" rx="9" ry="5" fill="#fff"/><path d="M24 24L10 10M24 24l14-14M24 24L10 38M24 24l14 14" stroke="#fff" stroke-width="2.5"/><ellipse cx="10" cy="10" rx="6" ry="2.5" fill="#fff"/><ellipse cx="38" cy="10" rx="6" ry="2.5" fill="#fff"/><ellipse cx="10" cy="38" rx="6" ry="2.5" fill="#fff"/><ellipse cx="38" cy="38" rx="6" ry="2.5" fill="#fff"/></svg></span>
+            <span class="kicker">MIDDLE EAST</span>
+          </div>
+          <h2 class="headline">Two Italians killed in Kuwait</h2>
+          <p class="summary">A drone attack in Kuwait kills two Italian technicians as tensions with Iran rise.</p>
+        </div>
+      </article>
+
+      <article class="card span2" style="--accent:#B8860B">
+        <div class="body">
+          <div class="top">
+            <span class="icon"><svg viewBox="0 0 48 48" fill="none"><path d="M10 40h28M10 40V10" stroke="#fff" stroke-width="2.5"/><path d="M14 30l9-9 7 6 10-12" stroke="#fff" stroke-width="3"/><path d="M40 15l-2 8-6-2z" fill="#fff"/></svg></span>
+            <span class="kicker">ECONOMY</span>
+          </div>
+          <h2 class="headline">France slips into recession</h2>
+          <p class="summary">France&rsquo;s economy shrank 0.2% in the third quarter, INSEE data shows.</p>
+        </div>
+      </article>
+
+      <article class="card span3" style="--accent:#2E7D32">
+        <div class="body">
+          <div class="top">
+            <span class="icon"><svg viewBox="0 0 48 48" fill="none"><rect x="12" y="16" width="24" height="22" rx="4" fill="#fff"/><path d="M18 16v-3a6 6 0 0 1 12 0v3" stroke="#fff" stroke-width="3"/></svg></span>
+            <span class="kicker">RETAIL</span>
+          </div>
+          <h2 class="headline">Black Friday hits the malls</h2>
+          <p class="summary">Shoppers ditch their screens and hit the malls as Black Friday deals begin.</p>
+        </div>
+      </article>
+
+      <article class="card span3" style="--accent:#6A4C93">
+        <div class="body">
+          <div class="top">
+            <span class="icon"><svg viewBox="0 0 48 48" fill="none"><path d="M8 30h32l-6 10H14z" fill="#fff"/><path d="M24 30V10" stroke="#fff" stroke-width="3"/><path d="M24 10l13 14H24z" fill="#fff"/><path d="M8 42c3-3 6 3 9 0s6 3 9 0 6 3 9 0" stroke="#fff" stroke-width="2"/></svg></span>
+            <span class="kicker">MIGRATION</span>
+          </div>
+          <h2 class="headline">Eight dead off Canary Islands</h2>
+          <p class="summary">At least eight migrants die as a boat carrying about 100 is rescued off Spain.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="also">ALSO ON 27 NOVEMBER: De Cos picked to lead the ECB &middot; Ebola cases in Congo pass 12,000 &middot; North Korea said to halt missile aid to Russia</div>
+
+    <footer class="footer">
+      <div>Sources: Reuters &middot; BBC &middot; France 24 &middot; Anadolu Agency &middot; The Guardian &middot; 10 Things News</div>
+      <div>Every event above happened, or was first reported, on 27 November 2026.</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
